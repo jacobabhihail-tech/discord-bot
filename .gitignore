@@ -1,0 +1,21 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment folder (if you have one)
+venv/
+env/
+.venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# Discord bot secret config
+config.json   
+
+# OS files
+.DS_Store
+Thumbs.db
